@@ -64,6 +64,9 @@
   - title: Choosing a Reference
     url: /Tutorial_files/ReferencingforEEGdata
     not_numbered: true
+  - title: Filtering and Artifact Rejection
+    url: /Tutorial_files/FilteringAndArtifactRejection
+    not_numbered: true
 
 - divider: true
 
