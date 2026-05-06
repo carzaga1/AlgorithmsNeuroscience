@@ -90,6 +90,17 @@
 
 - divider: true
 
+- title: Statistics
+  url: /Tutorial_files/statistics
+  not_numbered: false
+  expand_sections: true
+  sections:
+  - title: Statistical Analysis
+    url: /Tutorial_files/StatisticalAnalysis
+    not_numbered: true
+
+- divider: true
+
 - title: About Us
   url: /Tutorial_files/About
   not_numbered: false
